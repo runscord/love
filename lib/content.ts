@@ -68,6 +68,7 @@ export const FERRIS_CARRIAGES: { src: string; line: string }[] = [
   { src: '/ferris/carriage-8.png', line: 'makes me wetter' },
   { src: '/ferris/carriage-9.png', line: 'makes me wettest' },
   { src: '/ferris/carriage-10.png', line: 'galuuuu' },
+]
 
 /**
  * ---------- THE GALLERY ----------
