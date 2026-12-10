@@ -58,16 +58,16 @@ export const BOUQUET_PHOTOS: string[] = [
  * Put your photos in /public/ferris/ and write one line for each.
  */
 export const FERRIS_CARRIAGES: { src: string; line: string }[] = [
-  { src: '/ferris/carriage-1.png', line: 'the day everything started' },
-  { src: '/ferris/carriage-2.png', line: 'you, being cute as always' },
-  { src: '/ferris/carriage-3.png', line: 'my favourite smile ever' },
-  { src: '/ferris/carriage-4.png', line: 'us against the world' },
-  { src: '/ferris/carriage-5.png', line: 'i could stare at this forever' },
-  { src: '/ferris/carriage-6.png', line: 'best day, best girl' },
-  { src: '/ferris/carriage-7.png', line: 'my whole heart right here' },
-  { src: '/ferris/carriage-8.png', line: 'remember this one?' },
-  { src: '/ferris/carriage-9.png', line: 'still can not believe you are mine' },
-  { src: '/ferris/carriage-10.png', line: 'many many more to come <3' },
+  { src: '/ferris/carriage-1.png', line: 'latest favv' },
+  { src: '/ferris/carriage-2.png', line: 'uncill' },
+  { src: '/ferris/carriage-3.png', line: 'cutu hehe' },
+  { src: '/ferris/carriage-4.png', line: 'makes me wet' },
+  { src: '/ferris/carriage-5.png', line: 'ooh lala' },
+  { src: '/ferris/carriage-6.png', line: 'first cutu h ji' },
+  { src: '/ferris/carriage-7.png', line: 'bhau bhau wala cutu' },
+  { src: '/ferris/carriage-8.png', line: 'makes me wetter' },
+  { src: '/ferris/carriage-9.png', line: 'makes me wettest' },
+  { src: '/ferris/carriage-10.png', line: 'galuuuu' },
 ]
 
 /**
